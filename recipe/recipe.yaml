@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.0.3"
+  version: "1.0.4"
 
 package:
   name: kagglehub
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/k/kagglehub/kagglehub-${{ version }}.tar.gz
-  sha256: 1ce657f17f836992bf9c341d4b203380e33beed336dffff970af10457424778b
+  sha256: 6443e7cb4282804fdb10b83b4aeca1c8c0ca445b21a62c382a7eb90e0db24e6b
 
 build:
   number: 0
